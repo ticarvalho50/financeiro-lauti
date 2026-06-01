@@ -48,7 +48,7 @@ Ideal para quem quer **organizar patrimônio familiar** e ter clareza sobre **sa
 ## Início rápido
 
 ```bash
-git clone https://github.com/ticarvlho50/financeiro-lauti.git
+git clone https://github.com/ticarvalho50/financeiro-lauti.git
 cd financeiro-lauti
 npm install
 cp .env.example .env
@@ -113,7 +113,7 @@ Valores negativos são tratados como despesa; positivos seguem o tipo padrão es
 
 ## Contribuindo
 
-Issues e PRs são bem-vindos. Para bugs ou ideias, abra uma [issue](https://github.com/ticarvlho50/financeiro-lauti/issues).
+Issues e PRs são bem-vindos. Para bugs ou ideias, abra uma [issue](https://github.com/ticarvalho50/financeiro-lauti/issues).
 
 ---
 
@@ -124,5 +124,5 @@ Issues e PRs são bem-vindos. Para bugs ou ideias, abra uma [issue](https://gith
 ---
 
 <p align="center">
-  Desenvolvido por <a href="https://github.com/ticarvlho50">@ticarvlho50</a>
+  Desenvolvido por <a href="https://github.com/ticarvalho50">@ticarvalho50</a>
 </p>
