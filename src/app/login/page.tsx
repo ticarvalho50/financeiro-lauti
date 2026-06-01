@@ -13,9 +13,9 @@ export default function LoginPage() {
           <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/20 text-primary">
             <Wallet className="h-7 w-7" />
           </div>
-          <CardTitle className="text-2xl">Financeiro LauTi</CardTitle>
+          <CardTitle className="text-2xl">FinanceSaver</CardTitle>
           <CardDescription>
-            Finanças e investimentos da família — tudo local e seguro
+            Family finance & investments — local, private, and secure
           </CardDescription>
         </CardHeader>
         <CardContent>

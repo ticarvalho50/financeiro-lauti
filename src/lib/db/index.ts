@@ -5,11 +5,20 @@ import path from "path";
 import fs from "fs";
 
 const DATA_DIR = path.join(process.cwd(), "data");
-const DB_PATH = path.join(DATA_DIR, "financeiro.db");
+const DB_PATH = path.join(DATA_DIR, "finance-saver.db");
+const LEGACY_DB_PATH = path.join(DATA_DIR, "financeiro.db");
 
 function ensureDataDir() {
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
+  }
+  if (!fs.existsSync(DB_PATH) && fs.existsSync(LEGACY_DB_PATH)) {
+    fs.renameSync(LEGACY_DB_PATH, DB_PATH);
+    for (const suffix of ["-shm", "-wal"]) {
+      const legacy = `${LEGACY_DB_PATH}${suffix}`;
+      const next = `${DB_PATH}${suffix}`;
+      if (fs.existsSync(legacy)) fs.renameSync(legacy, next);
+    }
   }
 }
 

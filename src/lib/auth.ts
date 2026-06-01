@@ -4,7 +4,7 @@ import { getDb } from "./db";
 import { settings } from "./db/schema";
 import { eq } from "drizzle-orm";
 
-const SESSION_COOKIE = "lauti_session";
+const SESSION_COOKIE = "finance_saver_session";
 const SESSION_VALUE = "authenticated";
 
 export async function verifyPassword(password: string): Promise<boolean> {

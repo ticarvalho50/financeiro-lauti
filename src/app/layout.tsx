@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Financeiro LauTi",
-  description: "Finanças e investimentos da família",
+  title: "FinanceSaver",
+  description: "Family finance and investments — local-first dashboard",
 };
 
 export default function RootLayout({

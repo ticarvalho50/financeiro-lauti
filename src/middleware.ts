@@ -13,7 +13,7 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const session = request.cookies.get("lauti_session")?.value;
+  const session = request.cookies.get("finance_saver_session")?.value;
   const isAuth = session === "authenticated";
   const isPublic = PUBLIC.some((p) => pathname.startsWith(p));
 

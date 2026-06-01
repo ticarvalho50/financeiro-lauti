@@ -37,8 +37,8 @@ export function Sidebar() {
           <Wallet className="h-5 w-5" />
         </div>
         <div>
-          <p className="font-bold tracking-tight">Financeiro</p>
-          <p className="text-xs text-muted-foreground">LauTi · Família</p>
+          <p className="font-bold tracking-tight">FinanceSaver</p>
+          <p className="text-xs text-muted-foreground">Family Finance</p>
         </div>
       </div>
 

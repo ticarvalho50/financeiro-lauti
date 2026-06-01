@@ -5,6 +5,6 @@ export default defineConfig({
   out: "./drizzle",
   dialect: "sqlite",
   dbCredentials: {
-    url: "./data/financeiro.db",
+    url: "./data/finance-saver.db",
   },
 });

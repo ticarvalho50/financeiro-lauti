@@ -1,6 +1,6 @@
-# Financeiro LauTi
+# FinanceSaver
 
-**Controle financeiro familiar local-first** — finanças do dia a dia e investimentos no Brasil, em um único dashboard. Seus dados ficam no seu computador, sem nuvem.
+**Local-first family finance platform** — day-to-day money management and Brazil-focused investments in one dashboard. Your data stays on your machine, not in the cloud.
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -9,63 +9,63 @@
 
 ---
 
-## Por que este projeto?
+## Why FinanceSaver?
 
-Muitas famílias usam planilhas fragmentadas ou apps que exigem assinatura e enviam dados para servidores externos. O **Financeiro LauTi** resolve isso com:
+Families often juggle spreadsheets or subscription apps that send sensitive data to third-party servers. **FinanceSaver** offers:
 
-- **Privacidade** — banco SQLite local (`data/financeiro.db`)
-- **Visão unificada** — contas, orçamento, metas e carteira de investimentos
-- **Foco Brasil** — BRL, USD, EUR; CDB, Tesouro, ações, FIIs e fundos
-- **Pronto para evoluir** — importação CSV hoje; rede local amanhã
+- **Privacy** — SQLite database stored locally (`data/finance-saver.db`)
+- **Unified view** — accounts, budgets, goals, and investment portfolio
+- **Built for Brazil** — BRL, USD, EUR; CDB, Treasury, stocks, FIIs, and funds
+- **Extensible** — CSV import today; LAN access tomorrow
 
-Ideal para quem quer **organizar patrimônio familiar** e ter clareza sobre **salários vs rendas extras**.
-
----
-
-## Funcionalidades
-
-| Módulo | O que faz |
-|--------|-----------|
-| **Dashboard** | Patrimônio total, fluxo do mês, salários vs rendas extras, gastos por categoria, alocação da carteira |
-| **Transações** | Receitas, despesas, transferências, multi-moeda com câmbio |
-| **Orçamento** | Limites mensais por categoria com alertas visuais |
-| **Investimentos** | Posições, P&L simples, atualização manual de cotação |
-| **Metas** | Reserva de emergência, viagens, objetivos com % de progresso |
-| **Importar** | CSV do banco (`data`, `descricao`, `valor`) |
-| **Configurações** | Contas, categorias (salário / renda extra), câmbio, senha |
+Track **salary vs extra income**, control spending, and grow wealth with clarity.
 
 ---
 
-## Stack
+## Features
+
+| Module | Description |
+|--------|-------------|
+| **Dashboard** | Net worth, monthly cash flow, salary vs side income, spending by category, portfolio allocation |
+| **Transactions** | Income, expenses, transfers, multi-currency with FX rates |
+| **Budget** | Monthly category limits with visual progress |
+| **Investments** | Positions, simple P&L, manual price updates |
+| **Goals** | Emergency fund, trips, savings targets with completion % |
+| **Import** | Bank CSV (`date`, `description`, `amount`) |
+| **Settings** | Accounts, categories (salary / extra income), FX, password |
+
+---
+
+## Tech stack
 
 - **Frontend:** Next.js 15 (App Router), React 19, Tailwind CSS 4
-- **UI:** Radix UI, Recharts, Framer Motion, tema claro/escuro
+- **UI:** Radix UI, Recharts, Framer Motion, light/dark theme
 - **Backend:** Server Actions, API Routes
-- **Dados:** Drizzle ORM + better-sqlite3
+- **Data:** Drizzle ORM + better-sqlite3
 
 ---
 
-## Início rápido
+## Quick start
 
 ```bash
-git clone https://github.com/ticarvalho50/financeiro-lauti.git
-cd financeiro-lauti
+git clone https://github.com/ticarvalho50/finance-saver.git
+cd finance-saver
 npm install
 cp .env.example .env
-npm run db:seed   # dados de demonstração (opcional)
+npm run db:seed   # demo data (optional)
 npm run dev
 ```
 
-Abra **http://localhost:3000** e use a senha definida em `.env` (padrão em `.env.example`).
+Open **http://localhost:3000** and sign in with the password from your `.env` file.
 
-### Rede local (acessar do celular em casa)
+### LAN access (phone on home Wi‑Fi)
 
 ```bash
 npm run dev:lan
-# Acesse http://<IP-da-sua-máquina>:3000 na mesma Wi-Fi
+# Visit http://<your-machine-ip>:3000
 ```
 
-### Produção
+### Production
 
 ```bash
 npm run build
@@ -74,55 +74,53 @@ npm run start
 
 ---
 
-## Estrutura do projeto
+## Project structure
 
 ```
 src/
-  app/           # páginas e rotas
-  components/    # UI e dashboard
+  app/           # pages and routes
+  components/    # UI and dashboard
   lib/
-    db/          # schema Drizzle + SQLite
-    finance.ts   # agregações (patrimônio, receitas, orçamento)
-data/            # financeiro.db (gerado localmente, não versionado)
+    db/          # Drizzle schema + SQLite
+    finance.ts   # aggregations (net worth, income, budget)
+data/            # finance-saver.db (local, not versioned)
 ```
 
 ---
 
-## Importação CSV
-
-Arquivo com cabeçalho:
+## CSV import format
 
 ```csv
 data,descricao,valor
-2026-06-01,Supermercado,-150.00
-2026-06-05,Salário,8500.00
+2026-06-01,Supermarket,-150.00
+2026-06-05,Salary,8500.00
 ```
 
-Valores negativos são tratados como despesa; positivos seguem o tipo padrão escolhido na importação.
+Negative values are expenses; positive values follow the default type selected on import.
 
 ---
 
 ## Roadmap
 
-- [ ] Importação OFX
-- [ ] Cotação automática (B3 / APIs públicas)
-- [ ] Relatório mensal exportável (PDF)
-- [ ] Open Finance (integração bancária opcional)
+- [ ] OFX import
+- [ ] Automatic quotes (B3 / public APIs)
+- [ ] Monthly PDF reports
+- [ ] Optional Open Finance integration
 
 ---
 
-## Contribuindo
+## Contributing
 
-Issues e PRs são bem-vindos. Para bugs ou ideias, abra uma [issue](https://github.com/ticarvalho50/financeiro-lauti/issues).
+Issues and PRs are welcome. [Open an issue](https://github.com/ticarvalho50/finance-saver/issues) for bugs or ideas.
 
 ---
 
-## Licença
+## License
 
-[MIT](LICENSE) — use, adapte e compartilhe livremente.
+[MIT](LICENSE) — use, adapt, and share freely.
 
 ---
 
 <p align="center">
-  Desenvolvido por <a href="https://github.com/ticarvalho50">@ticarvalho50</a>
+  Built by <a href="https://github.com/ticarvalho50">@ticarvalho50</a>
 </p>
